@@ -2,6 +2,7 @@
 import Button from "../src/Button.jsx"
 import Calculator from "./Calculator.jsx"
 import Temperature from "./Tempreture.jsx"
+import Like from "./Like.jsx"
 function App() {
 
   return (
@@ -10,6 +11,7 @@ function App() {
       <Button />
       <Calculator />
       <Temperature />
+      <Like />
     </>
   )
 }
